@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherApplication</title>
+    <link rel="stylesheet" href="WeatherApplication.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script src="WeatherApplication.js" defer></script>
+</head>
+<body>
+    <div id="weather_informations_container">
+        <div id="search_container">
+            <input type="text" id="search_city_inputbox" name="SearchCity" placeholder="Search City">
+            <span id="search_icon_container">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </span>
+        </div>
+        <div id="city_name_container">
+            <div id="city_informations_container">
+                <span id="location_icon_container">
+                    <i  class="fa-solid fa-location-dot"></i>
+                </span>
+                <h1 id="city_name"></h1>
+            </div>
+        </div>
+        <div id="temperature_image_value_container">
+            <span id="weather_image_container">
+                
+            </span>
+            <h1 id="weather_description"></h1>
+            <h1 id="temperature_value_container"><span id="temperature_value"></span><span id="degree_celcius_container"><sup>o</sup>C</span></h1>
+        </div>
+        <div id="weather_status_wind_informations_container">
+            <div id="weather_status_container" class="weather_status_wind_informations">
+                <span id="humidity_icon" class="weather_status_icons">
+                    <i class="fa-solid fa-droplet"></i>
+                </span>
+                <h1 id="humidity">Humidity</h1>
+                <h1 id="humidity_value" class="wind_speed_humidity_values"></h1>
+            </div>
+            <div id="wind_informations_container" class="weather_status_wind_informations">
+                <span id="wind_icon" class="weather_status_icons">
+                    <i class="fa-solid fa-wind"></i>
+                </span>
+                <h1 id="wind_speed">WindSpeed</h1>
+                <h1 id="wind_speed_value" class="wind_speed_humidity_values"></h1>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
